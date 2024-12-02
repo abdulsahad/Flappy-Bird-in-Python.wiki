@@ -1,3 +1,4 @@
+![](https://github.com/abdulsahad/Flappy_Bird_PC_Project/blob/main/BG_image.jpeg)
 # Welcome to the Flappy Bird Wiki!
 
 ### Project:
