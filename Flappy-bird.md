@@ -1,4 +1,3 @@
-# Flappy bird
 ![R](https://github.com/user-attachments/assets/b552e866-a31d-41e8-a7f1-34b109784ec1)
 # Storyline
 Flappy Bird is a simple and popular game where you control a little bird. To make the bird fly, you just tap the screen. Your job is to help the bird fly through green pipes that have small openings in the middle. You need to avoid hitting the pipes or letting the bird fall to the ground.
