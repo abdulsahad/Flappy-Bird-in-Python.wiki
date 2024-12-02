@@ -8,4 +8,4 @@
 * A score should increase by 1 each time the Bird passes through a pair of pipes successfully.
 * A Game Over screen, showing the final score and allowing the player to restart.
 
-![](https://github.com/abdulsahad/Flappy_bird/blob/main/Flappy_Bird_Flowchart.png)
+[![](https://github.com/abdulsahad/Flappy_bird/blob/main/Flappy_Bird_Flowchart.png)](https://github.com/abdulsahad/Flappy_Bird_PC_Project/blob/main/Flappy_Bird_Flowchart%20(1).png)
